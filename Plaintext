@@ -1,0 +1,11 @@
+simulacao-brute-force-medusa-kali-defesa/
+├── .gitignore
+├── README.md
+├── wordlists/
+│   ├── usuarios_teste.txt
+│   └── senhas_comuns_teste.txt
+├── scripts/
+│   ├── gerar_wordlist_alvo.py
+│   └── analisar_logs_auth.py
+└── comandos_laboratorio/
+    └── roteiro_medusa_smb_ssh.sh
