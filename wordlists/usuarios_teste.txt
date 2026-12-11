@@ -1,0 +1,4 @@
+admin
+suporte
+operador
+qa_teste
